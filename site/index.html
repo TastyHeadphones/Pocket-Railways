@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#182d29">
+  <meta name="description" content="Run a miniature Japanese railway from a fishing port to a mountain onsen. Play in your browser or download Pocket Railways for desktop.">
+  <title>Pocket Railways · Play and download</title>
+  <link rel="icon" href="pocket_railways.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap nav">
+      <a class="operator" href="./"><img src="pocket_railways.svg" width="38" height="38" alt="">Aoba Coast Railway</a>
+      <a class="source" href="https://github.com/TastyHeadphones/Pocket-Railways">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="intro">
+      <div>
+        <h1>Pocket Railways</h1>
+        <p>Grow a small Japanese railway from a seaside fishing port to a mountain onsen. Set the fares, build up the station towns, and watch the trains go by.</p>
+      </div>
+      <a class="play" href="play/"><span aria-hidden="true">▶</span> Play in browser</a>
+    </div>
+    <fieldset class="routes">
+      <legend>Explore the routes</legend>
+      <input type="radio" name="line" id="coast" checked>
+      <label for="coast">Aoba Coast</label>
+      <input type="radio" name="line" id="valley">
+      <label for="valley">Kohaku Valley</label>
+      <figure class="coast">
+        <div class="scenery"><img src="aoba-coast.png" width="1280" height="720" alt="A local train runs past fishing boats, market streets, and the hills overlooking the coast."></div>
+        <figcaption><span>Shiohama Port</span><i></i><span>Aoba Market</span><i></i><span>Mizuki Hill</span></figcaption>
+      </figure>
+      <figure class="valley">
+        <div class="scenery"><img src="kohaku-valley.png" width="1280" height="720" alt="The blue Panorama Limited crosses a river between terraced tea fields and a hillside bathhouse."></div>
+        <figcaption><span>Lantern Works</span><i></i><span>Kohaku Tea Fields</span><i></i><span>Hoshimi Onsen</span></figcaption>
+      </figure>
+    </fieldset>
+    <section class="downloads" aria-labelledby="desktop">
+      <div class="download-copy">
+        <h2 id="desktop">Play on your desktop</h2>
+        <p>Dock the railway along the edge of your screen. Both lines keep earning for up to eight hours while you’re away.</p>
+      </div>
+      <div class="platforms">
+        <a href="downloads/pocket-railways-macos.zip" download><strong>macOS <b aria-hidden="true">↓</b></strong><small>Apple silicon &amp; Intel · ZIP</small></a>
+        <a href="downloads/pocket-railways-windows.zip" download><strong>Windows <b aria-hidden="true">↓</b></strong><small>x86-64 · ZIP</small></a>
+        <a href="downloads/pocket-railways-linux.zip" download><strong>Linux <b aria-hidden="true">↓</b></strong><small>x86-64 · ZIP</small></a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,8 @@
+/.godot/
+/addons/godot_ai/
+/addons/.godot_ai_update/
+/override.cfg
+/.codex/config.toml
+/builds/*
+!/builds/.gdignore
+.DS_Store

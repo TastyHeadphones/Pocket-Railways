@@ -1,0 +1,119 @@
+KEY	en	zh_CN	ru	es_ES	pt_BR	de	fr	ja	pl	ko
+LANG_NAME	English	简体中文	Русский	Español (España)	Português (Brasil)	Deutsch	Français	日本語	Polski	한국어
+TITLE	Pocket Railways	口袋铁道	Карманные железные дороги	Ferrocarriles de bolsillo	Ferrovias de Bolso	Pocket Railways	Chemins de fer de poche	ポケット鉄道	Kieszonkowa kolej	포켓 철도
+DIVISION	AOBA COAST RAILWAY	青叶海岸铁道	ЖЕЛЕЗНАЯ ДОРОГА ПОБЕРЕЖЬЯ АОБА	FERROCARRIL DE LA COSTA DE AOBA	FERROVIA DA COSTA DE AOBA	AOBA-KÜSTENBAHN	CHEMIN DE FER DE LA CÔTE D’AOBA	青葉海岸鉄道	KOLEJ WYBRZEŻA AOBA	아오바 해안 철도
+LINE	AOBA COAST LINE	青叶海岸线	ЛИНИЯ АОБА	LÍNEA COSTA DE AOBA	LINHA COSTEIRA DE AOBA	AOBA-KÜSTENLINIE	LIGNE CÔTIÈRE D’AOBA	青葉海岸線	LINIA WYBRZEŻA AOBA	아오바 해안선
+TREASURY	TREASURY	资金	БЮДЖЕТ	TESORERÍA	CAIXA	KASSE	TRÉSORERIE	運転資金	KASA	보유 자금
+RIDERS	RIDERS	累计乘客	ПАССАЖИРЫ	VIAJEROS	PASSAGEIROS	FAHRGÄSTE	VOYAGEURS	累計乗客数	PASAŻEROWIE	누적 승객
+PER_MIN	NET / MIN	净收益／分	ПРИБЫЛЬ / МИН	NETO / MIN	LÍQUIDO / MIN	NETTO / MIN	NET / MIN	純益／分	ZYSK / MIN	순이익 / 분
+SETTINGS	Settings	设置	Настройки	Ajustes	Configurações	Einstellungen	Paramètres	設定	Ustawienia	설정
+STATIONS	Stations	车站	Станции	Estaciones	Estações	Bahnhöfe	Gares	駅	Stacje	역
+FLEET	Fleet	车队	Поезда	Trenes	Trens	Fuhrpark	Trains	車両	Tabor	차량
+EXPANSION	Expansion	扩建	Расширение	Ampliación	Expansão	Ausbau	Extension	延伸	Rozbudowa	연장
+DESKTOP	Desktop mode	桌面伴侣模式	Режим рабочего стола	Modo escritorio	Modo área de trabalho	Desktopmodus	Mode bureau	デスクトップモード	Tryb pulpitu	데스크톱 모드
+MANAGE	Manage railway	铁路管理	Управление дорогой	Gestionar la línea	Gerenciar ferrovia	Bahn verwalten	Gérer la ligne	鉄道を管理	Zarządzaj koleją	철도 운영
+DISPATCH	DISPATCH ORDERS	调度任务	ЗАДАНИЯ ДИСПЕТЧЕРА	ÓRDENES DE SERVICIO	ORDENS DE SERVIÇO	BETRIEBSAUFTRÄGE	ORDRES DE SERVICE	運行指令	ZADANIA DYSPOZYTORA	운행 지령
+HARBOR	Shiohama Port	盐滨港	Порт Сиохама	Puerto de Shiohama	Porto de Shiohama	Hafen Shiohama	Port de Shiohama	潮浜港	Port Shiohama	시오하마항
+MARKET	Aoba Market	青叶市场	Рынок Аоба	Mercado de Aoba	Mercado de Aoba	Markt Aoba	Marché d’Aoba	青葉市場	Targ Aoba	아오바 시장
+HILL	Mizuki Hill	水木丘	Холм Мидзуки	Colina de Mizuki	Colina Mizuki	Hügel Mizuki	Colline de Mizuki	水木の丘	Wzgórze Mizuki	미즈키 언덕
+HARBOR_DESC	A fishing port with room to grow.	渔港周边还有开发空间。	Рыбацкий порт с местом для застройки.	Un puerto pesquero con espacio para crecer.	Um porto pesqueiro com espaço para crescer.	Ein Fischerhafen mit Platz zum Wachsen.	Un port de pêche qui peut s’agrandir.	まだ発展の余地がある漁港。	Port rybacki z miejscem na rozbudowę.	개발 여지가 있는 작은 어항.
+MARKET_DESC	Local shops draw crowds to the platform.	街边店铺为车站带来源源不断的客流。	Местные лавки привлекают пассажиров.	Los comercios locales atraen viajeros al andén.	O comércio local atrai passageiros à plataforma.	Die Läden im Viertel bringen Fahrgäste.	Les commerces du quartier attirent les voyageurs.	商店街のにぎわいが駅に人を呼ぶ。	Miejscowe sklepy przyciągają podróżnych.	동네 상점이 승강장으로 사람을 모은다.
+HILL_DESC	A hillside stop at the foot of the shrine.	神社山脚下的一座小站。	Станция на склоне у подножия святилища.	Un apeadero al pie de la colina del santuario.	Uma parada na encosta, aos pés do santuário.	Ein Halt am Fuß des Schreinhügels.	Une halte au pied de la colline du sanctuaire.	神社のふもとにある小さな駅。	Przystanek u podnóża wzgórza ze świątynią.	신사가 있는 언덕 아래의 작은 역.
+HILL_LOCKED	Surveyed for a future rail extension.	已完成线路延伸勘测。	Трасса будущего участка уже разведана.	Trazado estudiado para una futura ampliación.	Trecho vistoriado para futura expansão.	Die Trasse für die Verlängerung ist vermessen.	Le tracé du futur prolongement est étudié.	延伸に向けた測量が完了。	Wyznaczono trasę przyszłego przedłużenia.	노선 연장을 위한 측량을 마쳤다.
+SURVEY	SURVEY COMPLETE	勘测完成	ИЗЫСКАНИЯ ЗАВЕРШЕНЫ	TRAZADO ESTUDIADO	VISTORIA CONCLUÍDA	VERMESSUNG ABGESCHLOSSEN	ÉTUDE TERMINÉE	測量完了	POMIARY ZAKOŃCZONE	측량 완료
+DEVELOP_TITLE	District investment	片区投资	Развитие района	Inversión en el barrio	Investimento no bairro	Quartiersentwicklung	Investissement local	駅前開発	Inwestycja w dzielnicę	역세권 투자
+DEVELOP_DESC	Add shops and homes to grow ridership and rent.	新建商铺和住宅，增加客流和租金。	Магазины и жильё приносят аренду и пассажиров.	Abre comercios y viviendas para sumar viajeros y alquileres.	Crie lojas e moradias para atrair passageiros e gerar aluguéis.	Läden und Wohnungen bringen Fahrgäste und Mieteinnahmen.	Logements et commerces génèrent des loyers et attirent des voyageurs.	店舗と住宅を増やし、乗客数と賃料収入を伸ばす。	Sklepy i mieszkania zwiększają ruch i wpływy z najmu.	상점과 주택을 늘려 승객과 임대 수익을 확보한다.
+STATION_STATS	%d waiting · Level %d	候车 %d 人 · 片区等级 %d	Ожидают: %d · Уровень %d	En espera: %d · Nivel %d	%d aguardando · Nível %d	%d warten · Stufe %d	%d en attente · Niveau %d	待ち人数 %d人 · 開発レベル %d	Oczekuje: %d · Poziom %d	대기 %d명 · 개발 %d단계
+INVEST	Invest · %s	投资 · %s	Вложить · %s	Invertir · %s	Investir · %s	Investieren · %s	Investir · %s	投資 · %s	Zainwestuj · %s	투자 · %s
+UPGRADE	Upgrade · %s	升级 · %s	Улучшить · %s	Mejorar · %s	Melhorar · %s	Aufrüsten · %s	Améliorer · %s	強化 · %s	Ulepsz · %s	개량 · %s
+MAX_LEVEL	Fully upgraded	已达最高等级	Макс. уровень	Nivel máximo	Nível máximo	Voll ausgebaut	Niveau maximal	最大レベル	Poziom maksymalny	최고 단계
+VIEW_EXTENSION	View extension	查看延伸工程	К проекту расширения	Ver ampliación	Ver expansão	Ausbau ansehen	Voir le prolongement	延伸計画を見る	Zobacz rozbudowę	연장 공사 보기
+LOCAL_01	Aoba Local	青叶号普通列车	Поезд «Аоба»	Tren local Aoba	Trem local Aoba	Aoba-Nahverkehrszug	Omnibus Aoba	青葉普通列車	Pociąg lokalny Aoba	아오바 보통열차
+CAPACITY	CARRIAGE CAPACITY	车厢容量	ВМЕСТИМОСТЬ	CAPACIDAD	CAPACIDADE	KAPAZITÄT	CAPACITÉ	車両定員	POJEMNOŚĆ	차량 정원
+SIGNALS	SIGNALLING	信号系统	СИГНАЛИЗАЦИЯ	SEÑALIZACIÓN	SINALIZAÇÃO	SIGNALTECHNIK	SIGNALISATION	信号設備	SYGNALIZACJA	신호 설비
+FLEET_STATS	%d seats · Fleet %d · Signals %d	%d 个座位 · 车队 %d 级 · 信号 %d 级	Мест: %d · Поезд ур. %d · Сигналы ур. %d	%d plazas · Tren n. %d · Señales n. %d	%d lugares · Frota n. %d · Sinais n. %d	%d Plätze · Zugstufe %d · Signalstufe %d	%d places · Train niv. %d · Signaux niv. %d	座席 %d席 · 車両レベル %d · 信号レベル %d	Miejsca: %d · Tabor: %d · Sygnały: %d	좌석 %d개 · 차량 %d단계 · 신호 %d단계
+LIVERY_RED	Livery · Persimmon	涂装 · 柿红	Окраска · хурма	Librea · Caqui	Pintura · Caqui	Lackierung · Kaki	Livrée · Kaki	車体色 · 柿色	Malowanie · Kaki	도색 · 감색
+LIVERY_TEAL	Livery · Sea Glass	涂装 · 海玻璃绿	Окраска · морское стекло	Librea · Verde mar	Pintura · Verde-mar	Lackierung · Meergrün	Livrée · Vert marin	車体色 · 海硝子	Malowanie · Morska zieleń	도색 · 바다 유리색
+LIVERY_GOLD	Livery · Golden Rice	涂装 · 稻穗金	Окраска · золотой рис	Librea · Arroz dorado	Pintura · Arroz dourado	Lackierung · Goldreis	Livrée · Riz doré	車体色 · 稲穂色	Malowanie · Złoty ryż	도색 · 황금 벼색
+HILL_LINK	Mizuki Hill extension	水木丘延伸线	Участок до холма Мидзуки	Ampliación a la colina de Mizuki	Expansão até a Colina Mizuki	Verlängerung nach Mizuki	Prolongement vers Mizuki	水木の丘延伸計画	Przedłużenie do wzgórza Mizuki	미즈키 언덕 연장선
+LINK_DESC	Lay track from the market to the hillside shrine.	从市场铺轨至半山腰的神社。	Проложите путь от рынка к святилищу на холме.	Tiende vías del mercado al santuario de la colina.	Instale trilhos do mercado ao santuário na colina.	Verlege Gleise vom Markt bis zum Schrein am Hügel.	Posez des voies du marché au sanctuaire de la colline.	市場から丘の神社まで線路を敷く。	Połóż tory od targu do świątyni na wzgórzu.	시장에서 언덕의 신사까지 선로를 놓는다.
+LINK_ON	THROUGH SERVICE RUNNING	全线已贯通运营	СКВОЗНОЕ ДВИЖЕНИЕ ОТКРЫТО	SERVICIO DIRECTO EN MARCHA	SERVIÇO DIRETO EM OPERAÇÃO	DURCHGEHENDER BETRIEB AKTIV	LIAISON DIRECTE EN SERVICE	直通運転中	POŁĄCZENIE BEZPOŚREDNIE CZYNNE	직통 운행 중
+LINK_OFF	SURVEYED · AWAITING FUNDS	勘测完成 · 等待拨款	ТРАССА ГОТОВА · НУЖНЫ СРЕДСТВА	TRAZADO LISTO · PENDIENTE DE FONDOS	VISTORIA CONCLUÍDA · AGUARDA VERBA	VERMESSEN · FINANZIERUNG OFFEN	TRACÉ ÉTUDIÉ · FINANCEMENT EN ATTENTE	測量完了 · 資金待ち	TRASA WYZNACZONA · BRAK ŚRODKÓW	측량 완료 · 자금 확보 대기
+BUILD	Build line · %s	铺设线路 · %s	Проложить путь · %s	Construir vía · %s	Construir linha · %s	Strecke bauen · %s	Construire la ligne · %s	延伸工事 · %s	Zbuduj linię · %s	선로 건설 · %s
+FIRST_SERVICE	Carry 12 passengers	运送 12 名乘客	Перевезти 12 пассажиров	Transporta a 12 viajeros	Transporte 12 passageiros	Befördere 12 Fahrgäste	Transporter 12 voyageurs	乗客を12人運ぶ	Przewieź 12 pasażerów	승객 12명 수송
+MARKET_LEASE	Invest in Aoba Market	投资青叶市场	Вложиться в рынок Аоба	Invierte en el mercado de Aoba	Invista no Mercado de Aoba	Investiere im Marktviertel Aoba	Investir au marché d’Aoba	青葉市場に投資する	Zainwestuj w targ Aoba	아오바 시장에 투자
+MORE_SEATS	Upgrade carriage capacity	升级车厢容量	Увеличить вместимость	Amplía la capacidad del tren	Aumente a capacidade do trem	Erhöhe die Zugkapazität	Augmenter la capacité du train	車両定員を増やす	Zwiększ pojemność pociągu	차량 정원 확대
+REACH_HILL	Open the Mizuki extension	开通水木丘延伸线	Открыть участок Мидзуки	Abre la ampliación a Mizuki	Abra a expansão até Mizuki	Eröffne die Strecke nach Mizuki	Ouvrir le prolongement vers Mizuki	水木の丘まで延伸する	Otwórz przedłużenie do Mizuki	미즈키 연장선 개통
+HILL_LEASE	Develop Mizuki Hill to level 2	将水木丘开发至 2 级	Развить холм Мидзуки до 2-го ур.	Desarrolla Mizuki hasta el nivel 2	Eleve a Colina Mizuki ao nível 2	Baue Mizuki bis Stufe 2 aus	Développer Mizuki au niveau 2	水木の丘を開発レベル2にする	Rozwiń wzgórze Mizuki do poziomu 2	미즈키 언덕 개발 2단계 달성
+FULL_HOUSE	Carry 500 passengers	运送 500 名乘客	Перевезти 500 пассажиров	Transporta a 500 viajeros	Transporte 500 passageiros	Befördere 500 Fahrgäste	Transporter 500 voyageurs	乗客を500人運ぶ	Przewieź 500 pasażerów	승객 500명 수송
+CLAIM	Claim %s	领取 %s	Получить %s	Cobrar %s	Resgatar %s	%s abholen	Recevoir %s	%sを受け取る	Odbierz %s	%s 받기
+PROGRESS	%s / %s complete	已完成 %s / %s	Выполнено: %s / %s	Progreso: %s / %s	Progresso: %s / %s	Fortschritt: %s / %s	Progression : %s / %s	進捗 %s / %s	Postęp: %s / %s	진행도 %s / %s
+DISPATCH_PAID	Dispatch bonus received · %s	已领取调度奖励 · %s	Получена премия · %s	Prima de servicio cobrada · %s	Prêmio de serviço recebido · %s	Auftragsprämie erhalten · %s	Prime de service reçue · %s	指令報酬を受領 · %s	Odebrano premię · %s	운행 지령 보상 수령 · %s
+PROJECT_OPEN	Mizuki Hill service is open	水木丘延伸线已开通	Участок Мидзуки открыт	La ampliación a Mizuki está abierta	Expansão até Mizuki inaugurada	Die Strecke nach Mizuki ist eröffnet	La liaison vers Mizuki est ouverte	水木の丘まで開通しました	Linia do wzgórza Mizuki otwarta	미즈키 언덕 방면 개통
+UPGRADE_DONE	Investment complete	投资完成	Вложение завершено	Inversión realizada	Investimento concluído	Investition abgeschlossen	Investissement terminé	投資が完了しました	Inwestycja zakończona	투자 완료
+SAVE_ERROR	Could not save your railway	无法保存铁路进度	Не удалось сохранить игру	No se ha podido guardar la partida	Não foi possível salvar a partida	Die Bahn konnte nicht gespeichert werden	Impossible de sauvegarder la partie	鉄道のデータを保存できませんでした	Nie udało się zapisać gry	철도 운영 기록을 저장하지 못했습니다
+CLOCK	%s  /  Day %d  ·  %02d:%02d	%s  /  第 %d 天  ·  %02d:%02d	%s  /  День %d  ·  %02d:%02d	%s  /  Día %d  ·  %02d:%02d	%s  /  Dia %d  ·  %02d:%02d	%s  /  Tag %d  ·  %02d:%02d	%s  /  Jour %d  ·  %02d:%02d	%s  /  %d日目  ·  %02d:%02d	%s  /  Dzień %d  ·  %02d:%02d	%s  /  %d일차  ·  %02d:%02d
+SPRING	Spring	春季	Весна	Primavera	Primavera	Frühling	Printemps	春	Wiosna	봄
+SUMMER	Summer	夏季	Лето	Verano	Verão	Sommer	Été	夏	Lato	여름
+AUTUMN	Autumn	秋季	Осень	Otoño	Outono	Herbst	Automne	秋	Jesień	가을
+WINTER	Winter	冬季	Зима	Invierno	Inverno	Winter	Hiver	冬	Zima	겨울
+OFFLINE_TITLE	Welcome back	欢迎回来	С возвращением	Te damos la bienvenida	Que bom ter você de volta	Willkommen zurück	Bon retour	おかえりなさい	Witamy ponownie	어서 오세요
+OFFLINE_REPORT	Service ran for %d min %02d s while you were away.	离线期间，列车运营了 %d 分 %02d 秒。	За время отсутствия поезда ходили %d мин %02d с.	El servicio ha funcionado %d min %02d s en tu ausencia.	O serviço operou por %d min %02d s enquanto você estava fora.	In deiner Abwesenheit fuhr die Bahn %d Min. %02d Sek.	Le service a fonctionné %d min %02d s en votre absence.	留守の間も%d分%02d秒運行しました。	Pod twoją nieobecność kolej kursowała przez %d min %02d s.	자리를 비운 동안 %d분 %02d초 운행했습니다.
+OFFLINE_CASH	Net earnings · %s	净收益 · %s	Чистый доход · %s	Ingresos netos · %s	Ganhos líquidos · %s	Nettogewinn · %s	Recettes nettes · %s	純利益 · %s	Zysk netto · %s	순수익 · %s
+OFFLINE_RIDERS	Passengers carried · %s	运送乘客 · %s 人	Перевезено пассажиров · %s	Viajeros transportados · %s	Passageiros transportados · %s	Beförderte Fahrgäste · %s	Voyageurs transportés · %s	輸送人員 · %s人	Przewiezieni pasażerowie · %s	수송 승객 · %s명
+CONTINUE	Continue	继续	Продолжить	Continuar	Continuar	Weiter	Continuer	続ける	Kontynuuj	계속
+CLOSE	Close	关闭	Закрыть	Cerrar	Fechar	Schließen	Fermer	閉じる	Zamknij	닫기
+AUTOMATIC	System language	系统语言	Язык системы	Idioma del sistema	Idioma do sistema	Systemsprache	Langue du système	システムの言語	Język systemu	시스템 언어
+LANGUAGE	Language	语言	Язык	Idioma	Idioma	Sprache	Langue	言語	Język	언어
+AMBIENT	Ambient audio	环境音效	Звуки окружения	Sonido ambiente	Som ambiente	Umgebungsgeräusche	Ambiance sonore	環境音	Dźwięki otoczenia	환경음
+REDUCED_MOTION	Reduced motion	减少动态效果	Меньше анимации	Reducir movimiento	Reduzir movimento	Reduzierte Bewegung	Animations réduites	動きの軽減	Ogranicz animacje	움직임 줄이기
+ON	On	开启	Вкл.	Activado	Ligado	Ein	Activé	オン	Wł.	켜짐
+OFF	Off	关闭	Выкл.	Desactivado	Desligado	Aus	Désactivé	オフ	Wył.	꺼짐
+COMPANION	Window mode	窗口模式	Режим окна	Modo de ventana	Modo da janela	Fenstermodus	Mode d’affichage	表示モード	Tryb okna	창 모드
+DOCKED	Desktop companion	桌面伴侣	На рабочем столе	En el escritorio	Companheiro de mesa	Desktopbegleiter	Compagnon de bureau	デスクトップ常駐	Przy krawędzi pulpitu	데스크톱 동반 모드
+WINDOWED	Standard window	标准窗口	Обычное окно	Ventana estándar	Janela padrão	Standardfenster	Fenêtre standard	通常のウィンドウ	Zwykłe okno	일반 창
+MONITOR	Display	显示器	Монитор	Pantalla	Tela	Bildschirm	Écran	ディスプレイ	Ekran	디스플레이
+SCREEN_NUMBER	Display %d	显示器 %d	Монитор %d	Pantalla %d	Tela %d	Bildschirm %d	Écran %d	ディスプレイ %d	Ekran %d	디스플레이 %d
+PLACEMENT	Desktop size and position	桌面尺寸与位置	Размер и положение	Tamaño y posición	Tamanho e posição	Größe und Position	Taille et position	常駐時のサイズと位置	Rozmiar i położenie	데스크톱 크기와 위치
+SMALL	Small	小	Малый	Pequeño	Pequeno	Klein	Petit	小	Mały	작게
+MEDIUM	Medium	中	Средний	Mediano	Médio	Mittel	Moyen	中	Średni	보통
+LARGE	Large	大	Большой	Grande	Grande	Groß	Grand	大	Duży	크게
+TOP_EDGE	Top edge	屏幕上缘	Верх	Arriba	Topo	Oben	Bord haut	上端	Góra	위쪽
+BOTTOM_EDGE	Bottom edge	屏幕下缘	Низ	Abajo	Rodapé	Unten	Bord bas	下端	Dół	아래쪽
+PINNED	Pinned	置顶	Поверх окон	Fijado	Fixado	Angeheftet	Épinglé	最前面	Na wierzchu	항상 위
+UNPINNED	Unpinned	取消置顶	Не закреплять	Sin fijar	Solto	Gelöst	Détaché	通常	Zwykła kolejność	고정 안 함
+CLICK_THROUGH	Click-through scenery	风景区域鼠标穿透	Клики сквозь пейзаж	Clics a través del paisaje	Cliques através do cenário	Klicks durch die Landschaft	Clics à travers le décor	風景をクリック透過	Klikanie przez krajobraz	풍경 영역 클릭 통과
+YEN	¥%s	¥%s	%s ¥	%s ¥	¥ %s	%s ¥	%s ¥	¥%s	%s ¥	¥%s
+CARRY_CONTRACT	Carry %s passengers	运送 %s 名乘客	Перевезти пассажиров: %s	Transporta a %s viajeros	Transporte %s passageiros	Befördere %s Fahrgäste	Transporter %s voyageurs	乗客を%s人運ぶ	Przewieź pasażerów: %s	승객 %s명 수송
+FARE_STANDARD	Fare · Standard	票价 · 标准	Тариф · обычный	Tarifa · Estándar	Tarifa · Padrão	Tarif · Standard	Tarif · Standard	運賃 · 標準	Taryfa · standardowa	운임 · 일반
+FARE_COMMUNITY	Fare · Community	票价 · 惠民	Тариф · льготный	Tarifa · Popular	Tarifa · Popular	Tarif · Sozial	Tarif · Solidaire	運賃 · 地域割引	Taryfa · ulgowa	운임 · 지역 할인
+FARE_PLUS	Fare · Premium	票价 · 高端	Тариф · повышенный	Tarifa · Preferente	Tarifa · Premium	Tarif · Premium	Tarif · Premium	運賃 · 割増	Taryfa · premium	운임 · 할증
+FARE_DESC	Lower fares attract more riders. Higher fares earn more per ticket but attract fewer riders.	低票价吸引更多乘客。高票价提高单张车票收入，但客流会减少。	Низкие цены привлекают пассажиров. Высокие цены увеличивают выручку с билета, но снижают спрос.	Las tarifas bajas atraen viajeros. Las altas generan más por billete, pero reducen la demanda.	Tarifas mais baixas atraem passageiros. Tarifas altas rendem mais por bilhete, mas reduzem a procura.	Niedrige Fahrpreise locken mehr Fahrgäste an. Hohe Preise bringen mehr pro Ticket, senken aber die Nachfrage.	Les tarifs bas attirent plus de voyageurs. Les tarifs élevés rapportent davantage par billet, mais réduisent la demande.	運賃を下げると乗客が増えます。運賃を上げると1人あたりの収入は増えますが、乗客は減ります。	Niższe ceny przyciągają pasażerów. Wyższe ceny dają większy wpływ z biletu, ale zmniejszają popyt.	운임이 낮으면 승객이 늘어납니다. 운임이 높으면 표 한 장의 수익은 늘지만 승객이 줄어듭니다.
+VALLEY_LINE	Kohaku Valley Line	琥珀谷线	Линия долины Кохаку	Línea del valle de Kohaku	Linha do Vale de Kohaku	Kohaku-Talbahn	Ligne de la vallée de Kohaku	琥珀谷線	Linia doliny Kohaku	고하쿠 계곡선
+TO_VALLEY	Kohaku Valley →	琥珀谷 →	В долину Кохаку →	Al valle de Kohaku →	Vale de Kohaku →	Zum Kohaku-Tal →	Vallée de Kohaku →	琥珀谷へ →	Dolina Kohaku →	고하쿠 계곡으로 →
+TO_COAST	← Aoba Coast	← 青叶海岸	← Побережье Аоба	← Costa de Aoba	← Costa de Aoba	← Zur Aoba-Küste	← Côte d’Aoba	← 青葉海岸へ	← Wybrzeże Aoba	← 아오바 해안으로
+LANTERN	Lantern Works	灯笼工坊	Фонарные мастерские	Taller de faroles	Oficina de lanternas	Laternenwerk	Atelier des lanternes	提灯工房	Warsztat lampionów	등롱 공방
+TEA	Kohaku Tea Fields	琥珀茶园	Чайные поля Кохаку	Té de Kohaku	Chazais de Kohaku	Teefelder von Kohaku	Théiers de Kohaku	琥珀茶園	Plantacje herbaty Kohaku	고하쿠 차밭
+SPRINGS	Hoshimi Onsen	星见温泉	Онсэн Хосими	Balneario de Hoshimi	Termas de Hoshimi	Hoshimi-Onsen	Sources de Hoshimi	星見温泉	Termy Hoshimi	호시미 온천
+LANTERN_DESC	Lantern makers catch the morning railcar.	灯笼匠人搭乘清晨的列车上工。	Мастера едут в цех на утренней мотрисе.	Los artesanos llegan en el primer automotor.	Os artesãos chegam no primeiro trem da manhã.	Die Laternenmacher nehmen den Frühzug.	Les artisans arrivent par le premier train.	提灯職人が朝一番の列車で通う町。	Rzemieślnicy dojeżdżają tu porannym szynobusem.	등롱 장인들이 아침 열차로 출근한다.
+TEA_DESC	Tea pickers share the platform with hikers.	采茶人与徒步游客在站台上候车。	На платформе встречаются сборщики чая и туристы.	Los recolectores de té comparten andén con senderistas.	Colhedores de chá dividem a plataforma com trilheiros.	Teepflücker und Wanderer teilen sich den Bahnsteig.	Cueilleurs de thé et randonneurs partagent le quai.	茶摘みの人々とハイカーが集う駅。	Na peronie spotykają się zbieracze herbaty i turyści.	차를 따는 사람들과 등산객이 함께 기다리는 역.
+SPRINGS_DESC	An open-air bath overlooks the river gorge.	露天浴池俯瞰河谷。	Купальня под открытым небом нависает над ущельем.	Un baño al aire libre domina la garganta del río.	Um banho ao ar livre tem vista para o desfiladeiro.	Ein Freiluftbad überblickt die Schlucht.	Un bain en plein air surplombe les gorges.	渓谷を見下ろす露天風呂がある。	Z kąpieliska pod gołym niebem widać wąwóz.	협곡을 굽어보는 노천탕이 있다.
+CHARTER_TITLE	Open the Kohaku Valley Line	开通琥珀谷线	Открытие линии Кохаку	Abre la línea de Kohaku	Abra a linha de Kohaku	Die Kohaku-Talbahn eröffnen	Ouvrir la ligne de Kohaku	琥珀谷線を開業	Otwórz linię Kohaku	고하쿠 계곡선 개통
+CHARTER_DESC	Run a second railway alongside the Aoba Coast service.	开设第二条铁路，与青叶海岸线同时运营。	Запустите вторую линию параллельно прибрежной.	Opera una segunda línea junto a la de la costa.	Opere uma segunda linha junto com a linha costeira.	Betreibe neben der Küstenbahn eine zweite Strecke.	Exploitez une deuxième ligne en parallèle de la côte.	青葉海岸線と並行してもう一本の路線を運営する。	Uruchom drugą linię obok kolei nadmorskiej.	해안선과 동시에 두 번째 노선을 운영한다.
+CHARTER_INCLUDES	Includes two stations and the Reed Railcar	含两座车站及一辆芦苇号	Две станции и мотриса «Камыш»	Incluye dos estaciones y el automotor Junco	Inclui duas estações e a automotriz Junco	Mit zwei Bahnhöfen und dem Schilftriebwagen	Deux gares et l’autorail Roseau inclus	2駅と葦の里号が付属	Dwie stacje i szynobus Trzcina w cenie	역 두 곳과 갈대 동차 포함
+SPRINGS_LINK	Hoshimi Onsen extension	星见温泉延伸线	Участок до онсэна Хосими	Ampliación a Hoshimi	Expansão até Hoshimi	Ausbau zum Hoshimi-Onsen	Prolongement vers Hoshimi	星見温泉延伸計画	Przedłużenie do term Hoshimi	호시미 온천 연장선
+SPRINGS_LINK_DESC	Cross the gorge to reach the hot-spring inns.	跨越峡谷，连接温泉旅馆区。	Проложите путь через ущелье к гостиницам у источника.	Cruza la garganta hasta las posadas termales.	Atravesse a garganta até as pousadas termais.	Überquere die Schlucht bis zu den Thermengasthöfen.	Franchissez les gorges jusqu’aux auberges thermales.	渓谷を渡り、温泉宿の並ぶ町へ。	Przekrocz wąwóz i dojedź do pensjonatów przy termach.	협곡을 건너 온천 여관 마을까지 선로를 놓는다.
+SPRINGS_OPEN	Trains now serve Hoshimi Onsen	星见温泉站已通车	Открыто движение до онсэна Хосими	Ya llegan trenes a Hoshimi	Trens agora chegam a Hoshimi	Züge fahren jetzt zum Hoshimi-Onsen	Les trains desservent Hoshimi	星見温泉まで開通しました	Pociągi dojeżdżają do term Hoshimi	호시미 온천 방면 개통
+REED_CAR	Reed Railcar	芦苇号动车	Мотриса «Камыш»	Automotor Junco	Automotriz Junco	Schilftriebwagen	Autorail Roseau	葦の里号	Szynobus Trzcina	갈대 동차
+PANORAMA	Panorama Limited	全景特快	Экспресс «Панорама»	Expreso Panorámico	Expresso Panorâmico	Panorama-Express	Express Panorama	特急パノラマ	Ekspres Panorama	파노라마 특급
+BUY_TRAIN	Buy Panorama · %s	购入全景特快 · %s	Купить «Панораму» · %s	Comprar Panorámico · %s	Comprar Panorâmico · %s	Panoramazug kaufen · %s	Acheter le Panorama · %s	パノラマ購入 · %s	Kup Panoramę · %s	파노라마 구매 · %s
+USE_REED	Assign Reed Railcar	调入芦苇号	Назначить «Камыш»	Asignar Junco	Escalar Junco	Schilftriebwagen einsetzen	Affecter le Roseau	葦の里号に変更	Przydziel Trzcinę	갈대 동차 배정
+USE_PANORAMA	Assign Panorama	调入全景特快	Назначить «Панораму»	Asignar Panorámico	Escalar Panorâmico	Panoramazug einsetzen	Affecter le Panorama	パノラマに変更	Przydziel Panoramę	파노라마 배정
+PANORAMA_DESC	The Panorama adds 18 seats and ¥5 per ticket. Scenic runs take 20% longer.	全景特快增加18个座位，每张票多收5日元，观光行程延长20%。	В «Панораме» на 18 мест больше, билет дороже на 5 иен, а путь дольше на 20%.	El Panorámico añade 18 plazas y 5 ¥ por billete. El trayecto dura un 20 % más.	O Panorâmico tem 18 lugares a mais e cobra mais ¥5 por bilhete. A viagem leva 20% mais tempo.	Der Panoramazug hat 18 Plätze mehr. Tickets kosten 5 ¥ mehr, Fahrten dauern 20 % länger.	Le Panorama offre 18 places de plus. Le billet coûte 5 ¥ de plus et le trajet dure 20 % de plus.	パノラマは座席が18席多く、運賃が5円高い。景色を楽しむため所要時間は2割増し。	Panorama ma 18 miejsc więcej. Bilet kosztuje o 5 ¥ więcej, a przejazd trwa o 20% dłużej.	파노라마는 좌석이 18개 많고 운임은 5엔 높다. 경치를 즐기는 만큼 운행 시간이 20% 길다.
+TRAIN_NEXT	Train change scheduled at the next stop	将在下一站更换列车	Смена поезда на следующей станции	Cambio de tren en la próxima parada	Troca de trem na próxima parada	Zugwechsel am nächsten Halt	Changement de train au prochain arrêt	次の停車駅で車両を交換します	Zmiana pociągu na następnej stacji	다음 역에서 차량 교체 예정
+FACTORY_PAINT	Livery · Original	涂装 · 原厂	Окраска · заводская	Librea · Original	Pintura · Original	Lackierung · Original	Livrée · Origine	車体色 · 原色	Malowanie · fabryczne	도색 · 기본색
+VALLEY_TRIAL	Carry 40 valley passengers	运送40名山谷乘客	Перевезти 40 пассажиров в долине	Transporta a 40 viajeros en el valle	Transporte 40 passageiros no vale	Befördere 40 Fahrgäste im Tal	Transporter 40 voyageurs dans la vallée	谷の乗客を40人運ぶ	Przewieź 40 pasażerów w dolinie	계곡 승객 40명 수송
+OBS_ORDER	Acquire the Panorama Limited	购入全景特快	Купить экспресс «Панорама»	Adquiere el Expreso Panorámico	Adquira o Expresso Panorâmico	Kaufe den Panorama-Express	Acquérir l’Express Panorama	特急パノラマを購入する	Kup ekspres Panorama	파노라마 특급 구입
+SPRINGS_ORDER	Reach Hoshimi Onsen	开通星见温泉站	Добраться до онсэна Хосими	Llega a las termas de Hoshimi	Chegue às termas de Hoshimi	Erreiche den Hoshimi-Onsen	Atteindre les sources de Hoshimi	星見温泉まで延伸する	Dotrzyj do term Hoshimi	호시미 온천까지 연장
+INN_ORDER	Develop the spa district to level 2	将温泉区开发至2级	Развить район купален до 2-го ур.	Desarrolla el balneario hasta el nivel 2	Eleve o bairro termal ao nível 2	Baue das Thermenviertel bis Stufe 2 aus	Développer le quartier thermal au niveau 2	温泉街を開発レベル2にする	Rozwiń dzielnicę term do poziomu 2	온천 마을 개발 2단계 달성
+VALLEY_PREREQUISITE	Opening Mizuki Hill unlocks the Kohaku Valley charter.	开通水木丘后，可取得琥珀谷线运营权。	Откройте холм Мидзуки, чтобы получить доступ к линии Кохаку.	Abre la estación de Mizuki para acceder a la concesión de Kohaku.	Abra a estação de Mizuki para liberar a concessão de Kohaku.	Eröffne Mizuki, um die Konzession für das Kohaku-Tal freizuschalten.	Ouvrez Mizuki pour débloquer la concession de Kohaku.	水木の丘まで開通すると琥珀谷線を開業できます。	Otwarcie stacji Mizuki odblokuje koncesję na linię Kohaku.	미즈키 언덕을 개통하면 고하쿠 계곡선 운영권이 열립니다.

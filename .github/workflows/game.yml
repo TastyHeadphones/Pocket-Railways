@@ -1,0 +1,93 @@
+name: Build Pocket Railways and deploy Pages
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  game:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - name: Install Godot 4.8 and verify release archives
+        shell: bash
+        run: |
+          base=https://github.com/godotengine/godot-builds/releases/download/4.8-stable
+          editor=Godot_v4.8-stable_linux.x86_64.zip
+          templates=Godot_v4.8-stable_export_templates.tpz
+          curl --fail --silent --show-error --location --retry 3 "$base/$editor" --output "$RUNNER_TEMP/$editor"
+          curl --fail --silent --show-error --location --retry 3 "$base/$templates" --output "$RUNNER_TEMP/$templates"
+          (
+            cd "$RUNNER_TEMP"
+            printf '%s  %s\n' df6cc1aa1dab73ae61bfe9607a4cbcd8e9d8312f1c2792bc7234c2c3bb3b8893 "$editor" | sha256sum --check
+            printf '%s  %s\n' b8469c093e25fab3b78c8e3e12474cd962550116ba363eac7bb83adc9c730c78 "$templates" | sha256sum --check
+            unzip -q "$editor"
+            mv Godot_v4.8-stable_linux.x86_64 godot
+          )
+          chmod +x "$RUNNER_TEMP/godot"
+          echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
+          install_dir="$HOME/.local/share/godot/export_templates/4.8.stable"
+          mkdir -p "$install_dir"
+          unzip -q -j "$RUNNER_TEMP/$templates" templates/version.txt templates/linux_release.x86_64 templates/windows_release_x86_64.exe templates/macos.zip templates/web_nothreads_release.zip -d "$install_dir"
+      - name: Import resources and test
+        run: |
+          godot --headless --editor --import
+          godot --headless --script res://tests/run.gd
+      - name: Export desktop and browser builds
+        run: |
+          mkdir -p builds/Windows builds/Linux builds/site/downloads builds/site/play
+          godot --headless --export-release Windows 'builds/Windows/Pocket Railways.exe'
+          godot --headless --export-release Linux builds/Linux/pocket-railways.x86_64
+          godot --headless --export-release macOS builds/site/downloads/pocket-railways-macos.zip
+          godot --headless --export-release Web builds/site/play/index.html
+          (cd builds/Linux && zip -q ../site/downloads/pocket-railways-linux.zip pocket-railways.x86_64 pocket-railways.pck)
+          (cd builds/Windows && zip -q ../site/downloads/pocket-railways-windows.zip 'Pocket Railways.exe' 'Pocket Railways.pck')
+      - name: Launch Linux export and check the production pack
+        shell: bash
+        run: |
+          builds/Linux/pocket-railways.x86_64 --headless --quit-after 5 > "$RUNNER_TEMP/smoke.log" 2>&1
+          cat "$RUNNER_TEMP/smoke.log"
+          if rg 'ERROR|Failed to load|Could not open' "$RUNNER_TEMP/smoke.log"; then exit 1; fi
+          strings builds/Linux/pocket-railways.pck > "$RUNNER_TEMP/pack.txt"
+          if rg -i '(^|/)addons/godot_ai|_mcp_game_helper|res://tests/' "$RUNNER_TEMP/pack.txt"; then exit 1; fi
+          for archive in builds/site/downloads/*.zip; do unzip -tq "$archive"; done
+          for file in index.html index.js index.wasm index.pck; do test -s "builds/site/play/$file"; done
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: pocket-railways-desktop
+          path: builds/site/downloads/
+          if-no-files-found: error
+      - name: Assemble the game site
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: |
+          cp site/index.html site/style.css site/*.png assets/pocket_railways.svg builds/site/
+          cp assets/fonts/Manrope-{Medium,ExtraBold}.ttf assets/fonts/Manrope-OFL.txt builds/site/
+      - name: Upload the Pages site
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4.0.0
+        with:
+          path: builds/site
+
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: game
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: publish
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4.0.5
